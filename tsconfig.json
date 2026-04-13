@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ESNext", "DOM"],
+    "moduleResolution": "node",                 // Requerido para compatibilidad con resolveJsonModule y Vite.
+    "ignoreDeprecations": "6.0",
+    "strict": true,
+    "resolveJsonModule": true,                  // Permite importar JSON desde import data from './data.json'.
+    "isolatedModules": true,                    // Necesario para el hot reload de Vite y compilación archivo a archivo.
+    "esModuleInterop": true,
+    "noEmit": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "skipLibCheck": true,                       // Evita warnings innecesarios de dependencias.
+    "forceConsistentCasingInFileNames": true    // Verifica mayúsculas/minúsculas en imports (para LInux)
+  },
+  "include": ["src", "dummy.spec.ts", "main.ts"],
+  "exclude": ["node_modules", "dist"],            // Carpeta que TS ignora.
+}
