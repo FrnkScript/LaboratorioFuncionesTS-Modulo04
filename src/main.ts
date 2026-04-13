@@ -64,6 +64,7 @@ if (botonConfirmar !== null && botonConfirmar !== undefined && botonConfirmar in
     const cajaTexto = document.getElementById('cajaTexto');
     if (cajaTexto !== null && cajaTexto !== undefined && cajaTexto instanceof HTMLInputElement) {
 
+      //Crear el evento para que lea el valor del input.
       const displayTurno = document.getElementById('numero-turno');
       if (displayTurno !== null && displayTurno !== undefined && displayTurno instanceof HTMLHeadingElement) {
 
@@ -80,12 +81,7 @@ if (botonConfirmar !== null && botonConfirmar !== undefined && botonConfirmar in
         displayTurno.textContent = turno.toString().padStart(2, "0"); // Muestro el valor que ha escrito el usuario en el <h1> del html(en la pantalla).
         console.log(turno);
         
-      }
-  
-      //Crear el evento para que lea el valor del input.
-      
-  
-        
+      }    
     }
-    });
+  });
 }
